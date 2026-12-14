@@ -1,0 +1,2 @@
+# google.com-pub-9215557586037664-DIRECT-f08c47fec0942fa0
+google.com, pub-9215557586037664, DIRECT, f08c47fec0942fa0
